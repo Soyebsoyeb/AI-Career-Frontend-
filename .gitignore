@@ -1,0 +1,52 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build folders
+build/
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# Package managers
+.pnp
+.pnp.js
+
+# Temporary files
+tmp/
+temp/
+
+# Cache
+.cache/
+.parcel-cache/
+
+# OS files
+Thumbs.db
+
+# Runtime files
+*.pid
+*.seed
+*.pid.lock
+
+# Optional lockfiles (only if not using them)
+# yarn.lock
+# pnpm-lock.yaml
+
+# Next.js
+.next/
+out/
+
+# Turbo repo
+.turbo/
+
+# Vercel
+.vercel/
+
+# Testing
+jest-cache/
+playwright-report/
+
+# Misc
+*.tgz
